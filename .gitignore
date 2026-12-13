@@ -1,0 +1,5 @@
+__pycache__/
+*.gguf
+*.tflite
+*.pt2
+.ipynb_checkpoints/
